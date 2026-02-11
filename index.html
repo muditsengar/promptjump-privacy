@@ -1,0 +1,130 @@
+<!doctype html>
+  <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Privacy Policy – PromptJump</title>
+    <meta name="description" content="Privacy Policy for PromptJump – a Chrome
+  extension for quick navigation in AI chat conversations." />
+    <style>
+      :root {
+        --bg: #0b1020; --fg: #ffffff; --muted: #c7d2fe; --accent: #0ea5e9;
+      }
+      body { margin: 0; font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto,
+  Arial, sans-serif; background: var(--bg); color: var(--fg); }
+      .wrap { max-width: 820px; margin: 0 auto; padding: 32px 20px 56px; }
+      h1, h2 { line-height: 1.25; margin: 24px 0 12px; }
+      h1 { font-size: 28px; }
+      h2 { font-size: 20px; margin-top: 28px; }
+      p, li { color: #e5e7eb; }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      .card { background: rgba(255,255,255,0.06); border: 1px solid
+  rgba(255,255,255,0.08); border-radius: 12px; padding: 16px 18px; }
+      .dim { color: var(--muted); }
+      .meta { margin-top: 8px; font-size: 14px; color: var(--muted); }
+      ul { padding-left: 18px; }
+      hr { border: 0; height: 1px; background: rgba(255,255,255,0.12); margin: 24px
+  0; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        <strong>Extension:</strong> PromptJump<br/>
+        <strong>Developer:</strong> Mudit Singh Sengar<br/>
+        <strong>Contact:</strong> <a 
+  href="mailto:developer.matrology@gmail.com">developer.matrology@gmail.com</a><br/>
+        <strong>Effective date:</strong> 2026-02-11
+      </div>
+
+      <h2>Overview</h2>
+      <p>PromptJump is a Chrome extension that adds a navigation sidebar to AI chat
+  interfaces, allowing you to quickly jump between messages in long conversations.
+  It supports ChatGPT, Claude.ai, and Gemini.</p>
+      <div class="card">
+        <p><strong>PromptJump collects zero data.</strong> It has no storage, no
+  external API calls, no analytics, and no background scripts. All processing
+  happens entirely in your browser's memory.</p>
+      </div>
+
+      <h2>Data Collection</h2>
+      <p>PromptJump does <strong>not</strong> collect, store, or transmit any data.
+  Specifically:</p>
+      <ul>
+        <li><strong>No personal information</strong> is collected — no names,
+  emails, or identifiers.</li>
+        <li><strong>No browsing data</strong> is tracked — no URLs, page visits, or
+  click patterns.</li>
+        <li><strong>No conversation content</strong> is stored — the extension reads
+   visible message text from the page DOM solely to display navigation labels, and
+  this data is kept only in RAM for the duration of the page session.</li>
+        <li><strong>No analytics or telemetry</strong> — no usage metrics, crash
+  reports, or diagnostics are sent anywhere.</li>
+      </ul>
+
+      <h2>Data Storage</h2>
+      <p>PromptJump uses <strong>no persistent storage</strong> of any kind:</p>
+      <ul>
+        <li>No <code>localStorage</code> or <code>sessionStorage</code></li>
+        <li>No <code>chrome.storage</code></li>
+        <li>No cookies</li>
+        <li>No IndexedDB or any other browser storage API</li>
+      </ul>
+      <p>When you close or navigate away from a chat page, all in-memory data is
+  automatically discarded by the browser.</p>
+
+      <h2>Data Transmission</h2>
+      <p>PromptJump makes <strong>no network requests</strong>. It does not:</p>
+      <ul>
+        <li>Call any external APIs or servers</li>
+        <li>Send data to the developer or any third party</li>
+        <li>Load remote scripts, fonts, or resources</li>
+        <li>Include any advertising or tracking SDKs</li>
+      </ul>
+
+      <h2>Permissions</h2>
+      <p>The extension requests only <code>host_permissions</code> for the supported
+   AI chat sites:</p>
+      <ul>
+        <li><code>https://chatgpt.com/*</code></li>
+        <li><code>https://claude.ai/*</code></li>
+        <li><code>https://gemini.google.com/*</code></li>
+      </ul>
+      <p>These permissions allow the content script to inject the navigation sidebar
+   into the page. No other permissions (tabs, history, bookmarks, etc.) are
+  requested.</p>
+
+      <h2>How It Works</h2>
+      <p>PromptJump operates entirely as a content script:</p>
+      <ul>
+        <li>It reads the visible DOM of AI chat pages to identify messages.</li>
+        <li>It generates a sidebar with clickable labels for quick navigation.</li>
+        <li>All processing is <strong>client-side and in-memory only</strong>.</li>
+        <li>There are <strong>no background scripts</strong> or service
+  workers.</li>
+      </ul>
+
+      <h2>Third-Party Services</h2>
+      <p>PromptJump uses <strong>no third-party services</strong> — no analytics, no
+   ads, no crash reporting, no cloud infrastructure.</p>
+
+      <h2>Children's Privacy</h2>
+      <p>Since PromptJump collects no data whatsoever, there are no concerns
+  regarding children's data. The extension is safe for users of all ages.</p>
+
+      <h2>Changes</h2>
+      <p>We may update this policy if the extension's functionality changes. The
+  "Effective date" above will be updated accordingly.</p>
+
+      <h2>Contact</h2>
+      <p>Questions or concerns: <a 
+  href="mailto:developer.matrology@gmail.com">developer.matrology@gmail.com</a></p>
+
+      <hr />
+      <p class="dim">PromptJump is a purely client-side extension. Your
+  conversations and data never leave your browser.</p>
+    </div>
+  </body>
+  </html>
